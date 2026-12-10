@@ -1,14 +1,14 @@
 {
   "manifest_version": 1,
-  "version": "5.15.26",
+  "version": "5.15.27",
   "download_url": "https://errordoor.site/",
-  "notes": "优化慢速网络下的附件发送等待，并补充发送超时和连接中断提示。",
-  "package_url_macos": "https://github.com/akaiartesia-bot/error-door-releases/releases/download/v5.15.26/error-door-v5.15.26-macOS-x64.zip",
-  "package_sha256_macos": "0084fb7ae948e07ebed18bb505105db4a7be21998942d612cebcdf930c591d34",
-  "package_size_macos": 9099918,
-  "signature": "k88gQQTRTPu1UWhYa7oO2dYduO-5BDC2pJKHfW-obQE8HZHzsGOgdr7N379TBguvloKnzfU5uyd27dM1DUuM-eURfq8VPuhYfF8QdG3iN00IiHeeScoXJhGwa8x03cCkf_aiR0MNfzrO9TBCa7DckzjejVqW87f8AnI7ztxfN9LIfS9ax_OUrkWJg8M54-1isI4xsZlF0qFncrjcQli8aoErMjjA9b_ROfUuXsKUAfVqW2O0mNMcWIOO2IjoQ-SeAAqUoxj4TiTRCnOfXqa3YTyAv7rwES1dGUuYhlNp4dVKTS8Ja-i8nqxcvwXGP1n7WdT3Jfv0WOjhrvZ32zLf-g",
-  "package_url_windows": "https://github.com/akaiartesia-bot/error-door-releases/releases/download/v5.15.26/error-door-v5.15.26-windows-x64.zip",
-  "package_sha256_windows": "e53b944380662ea9c0850d6e3d6e67d979d4eed3da7fc327a63227df951720c7",
-  "package_size_windows": 12680794,
-  "signature_windows": "HsmEQbxM2_k8RKySxqRXDc0uFTJCBH2TSssFkBTiTZ3nxtZo4whvAMQAxFE-59COIB1eQ---FQSflPkMm4usMDTfQkojxff53bkz5cdi3O_WFnAOmdHOFHgFWJN_hIaS1-z-HaSxHM1yojZBi7VMRnmEcRlDMYl8LEASIYw_YQcmeTpcTMu3iFyYh1Tqvi-EM1kP3_ohJsuYN1t4U1Vuh5xJxG_zJJeoIaUN5Rva8S9VmYAyitRtr3Pb4biobCFJs2pmJwil4NMShgR1C9KrsIerqTJPZkpF-lFXPMuO9ffS1xJP9ezEFWzAt6XmD-d3QiEXuWjj_02LwwfKFLYqaw"
+  "notes": "来源核验支持直接选择保存的 PNG 原图，并通过分发记录匹配对应 QQ。",
+  "package_url_macos": "https://github.com/akaiartesia-bot/error-door-releases/releases/download/v5.15.27/error-door-v5.15.27-macOS-x64.zip",
+  "package_sha256_macos": "d618ff38e92498c7386934aa688114357a8c8e26f5b55b79680ff9c5060db260",
+  "package_size_macos": 9102427,
+  "signature": "Le7r_l8VXtolVHzvmkt0oJ2jQftX7xisSqIakrP0IFULp-f-kosG9OonszaFPpWj67Ex8ghuzTTYwrPOFPCkk4HBIMeKa4qIqZ0RFvvyigCgsjq3MndRDHlzmShb5QxBSbcWUek5zkBQ_8PVdzmJ2rCfsn6SU8T7fJC7_ugNbNDyyVQftkqjNTeyqmcYZMTYAQQTYEdOR8fPWW12aDy9EIlDhink-JeaPrjYqVze68R4i5XX2Mnu-yp3GqKHyXXynYlEnyoJFzZoOePaxoQ9I3yVi7A2rtzo8FdaG8hk-ux01gQZrcYaiFhfDWkOSUMnBm4Rb-wrghS2I6Snh5drMg",
+  "package_url_windows": "https://github.com/akaiartesia-bot/error-door-releases/releases/download/v5.15.27/error-door-v5.15.27-windows-x64.zip",
+  "package_sha256_windows": "1104b6c09a1043feb5b138be422bd121600c295f346fcbe77d2f82346fdc498e",
+  "package_size_windows": 12684633,
+  "signature_windows": "mHo8UdFi6X68O_TCWmy_5wIcOweAV3i1qw_lacV3HczODzh9T6upUB-zars4fR1etm2ko8jhYWPQWcOeCVZwioZNWQNKYyQh-32MVDj2b5bmzbusYXKH0oLicY7pCYUpzkSQB-n_yumc4i0VpXWu9CaBNDuPEWK3NvSg5P_-S8uHxvpcB5JscDFLWFHcfYP9LNDbb6htXmeTTlmhMjLMA0BaG9eOe9wXA3mGCqobNMHrS49QQcPte88wC0BpyLpJYvCLNueOK96GpJN-JFefjBZra6r7m-Gn9D54WeuMzSTFMe5v9N5NLvjsdxCHzjxa6hWw0Ltm6RhI6MNTXATbRg"
 }
